@@ -28,3 +28,14 @@ dd { margin:.2rem 0 0 }
 @media(max-width:700px) { .hero,.chapter { grid-template-columns:minmax(0,1fr); gap:1.6rem } .shell {width:calc(100% - 2rem)} figure { margin-right:12px } }
 h1,h2 { text-wrap:balance }
 a:active { opacity:.78 }
+@media(min-width:701px) {
+  .hero { padding-bottom:2.5rem }
+  .chapter { min-height:48rem; align-items:start; padding-top:5rem }
+  dl div+div { margin-top:1.45rem; padding-top:1.45rem }
+}
+@media(min-width:1000px) { .hero { min-height:46rem } }
+@media(min-width:1000px) {
+  .hero figure { align-self:end; margin-bottom:1.3rem }
+  .hero { grid-template-columns:minmax(0,.76fr) minmax(0,1.24fr) }
+  .chapter { min-height:53rem }
+}
