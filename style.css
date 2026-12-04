@@ -41,3 +41,7 @@ a:active { opacity:.78 }
   .chapter { min-height:53rem }
 }
 
+
+.policy { max-width: 46rem; margin: 3.5rem auto; }
+.policy h1 { font-size: clamp(2.7rem, 7vw, 5rem); margin-bottom: 1.4rem; }
+.policy h2 { font-size: clamp(1.55rem, 4vw, 2.25rem); letter-spacing: -.03em; line-height: 1.12; margin-top: 2rem; }
